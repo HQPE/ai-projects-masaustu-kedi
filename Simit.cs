@@ -734,9 +734,9 @@ namespace SimitPet
                 object sh = Activator.CreateInstance(t);
                 object sc = t.InvokeMember("CreateShortcut", BindingFlags.InvokeMethod, null, sh, new object[] { lnk });
                 Type lt = sc.GetType();
-                string ps = Path.Combine(Environment.SystemDirectory, @"WindowsPowerShell\v1.0\powershell.exe");
+                string ps = Path.Combine(Environment.SystemDirectory, "wscript.exe");
                 lt.InvokeMember("TargetPath", BindingFlags.SetProperty, null, sc, new object[] { ps });
-                lt.InvokeMember("Arguments", BindingFlags.SetProperty, null, sc, new object[] { "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File \"" + script + "\"" });
+                lt.InvokeMember("Arguments", BindingFlags.SetProperty, null, sc, new object[] { "\"" + Path.Combine(Path.GetDirectoryName(script), "Simit.vbs") + "\"" });
                 lt.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, sc, new object[] { Path.GetDirectoryName(script) });
                 lt.InvokeMember("WindowStyle", BindingFlags.SetProperty, null, sc, new object[] { 7 });
                 lt.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { "Simit masaüstü kedisi" });

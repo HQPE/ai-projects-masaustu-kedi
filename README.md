@@ -1,8 +1,8 @@
 # 🐱 ai-projects-masaustu-kedi
 
-**Simit**, Taşınma Günleri oyunundaki turuncu kedi, artık masaüstünde. Görev çubuğunun ve açık pencerelerin üstünde dolaşıyor, pencerelere zıplıyor, uyuyor, sevince mırlıyor ve uzun süre ekran başında kalınca mola vermeni hatırlatıyor.
+**Simit**, [Taşınma Günleri](https://hqpe.github.io/ai-projects-tasinma-gunleri/) oyunundaki turuncu kedi, artık masaüstünde. Görev çubuğunun ve açık pencerelerin üstünde dolaşıyor, pencerelere zıplıyor, uyuyor, sevince mırlıyor ve uzun süre ekran başında kalınca mola vermeni hatırlatıyor.
 
-Kurulum gerektirmez: Windows'ta hazır gelen PowerShell ve .NET ile çalışır.
+Kurulum gerektirmez: Windows'ta hazır gelen PowerShell ve .NET ile çalışır. Bahçe arkadaşı: [Saksı](https://github.com/HQPE/ai-projects-masaustu-bitki).
 
 ![Simit](docs/simit.png)
 
@@ -10,10 +10,12 @@ Kurulum gerektirmez: Windows'ta hazır gelen PowerShell ve .NET ile çalışır.
 
 ## ⚡ Kullanım
 
-**`Simit.bat`** dosyasına çift tıkla. Simit görev çubuğunun üstünde belirir, sağ altta da küçük bir kedi simgesi çıkar.
+**`Simit.vbs`** dosyasına çift tıkla. Simit görev çubuğunun üstünde belirir, sağ altta da küçük bir kedi simgesi çıkar.
 
 - Kapatmak için simgeye sağ tıklayıp **Çıkış**'ı seç.
-- `Simit.bat`'ı tekrar açarsan açık olan Simit kapanır, yenisi başlar.
+- `Simit.vbs`'yi tekrar açarsan açık olan Simit kapanır, yenisi başlar.
+
+> `Simit.bat` de aynı işi yapar ama bir an konsol penceresi açar. Windows Terminal varsayılan konsolsa boş pencere kalabildiği için `Simit.vbs` önerilir.
 
 ## 🐾 Neler yapar?
 
